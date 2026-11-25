@@ -4,6 +4,386 @@ Newest build first. PTB builds are numbered `<next stable>-ptb.<build>`,
 one build counter that never resets; a stable is a PTB promoted as it was.
 The same notes appear on the update screen in the app when a build is offered.
 
+## 2026.11.25-ptb — 2026-11-25
+
+- The Radio's cards now keep one width however many radios you have and whether a radio's details are open, talk, listen and Starcomm Alert cards are laid out alike so their controls line up, listen radios sit in their own section under your talk radios, and each card is shorter, with who's talking on one line.
+- On a narrower window the Radio's rows now start with each radio's name, shown in full, before its status and frequency, and talk and listen rows line up.
+
+- The Radio's band scope now names only your own radios and the channel you point at or tab to, plus directory frequencies once it shows 30 MHz or less, and never cuts a name short.
+
+- On the Radio, tap or click the microphone before a radio's name to make your talk key talk on it, without opening the radio's page.
+- On the Radio, the radio your talk key talks on now has a microphone before its name, on a touch screen too, so you can see at a glance which one you'll be heard on.
+
+- When Link Protocol is down, the Radio now says so once at the top, with what still works, instead of on every radio; with HorizonOS on your game PC away, the page keeps its Radio heading; and with no radio to talk on, the talk button is no longer a red error.
+
+- On a wide screen the Radio's cards now spread across the page instead of bunching on the left, and your listen radios sit beside your talk radios when there's room, so every radio is in view at once.
+- A quiet microphone is now brought up to a normal speaking level on its own, so other players hear you clearly without you turning anything up; Settings › Audio › Input gain is still there for a microphone that needs more.
+- On Market, a commodity's best sale and cheapest buy now always fit their cards, even for a price in the tens of millions in the panel beside the list; a long price steps down one size there instead of running past the border.
+
+- The in-game overlay now matches the app: an old location, no fix, an error or an advisory alert shows in the warning yellow rather than your livery colour (which now only means you), the selected Command row is highlighted with a full-height bar, and panel headings use the app's monospaced labels.
+
+- Mining and Blueprints now show the trail of where you came from, as the Star Map and Waypoints do, when you arrive from an ore's "Refines into" or a blueprint's ingredient, so you can step back along it.
+- While the Star Map loads, its Universe button looks like the one on the loaded map, and the Universe list's filter has a clear button, with Escape emptying it before a second Escape closes the list.
+
+- The Dispatch board is now a titled list like the other pages' lists: calls are rows rather than separate cards, and the call open beside the board is marked with the same highlight and bar, keeping each call's priority chip.
+
+- The Radio page opens like the others: its title, Link Protocol status and Zulu clock on one row, and Frequencies, Add radio, Plans and Log on a row of their own under it, inside the page margins; the "No position yet" note is a plain line under them.
+- While the Star Map loads, its Universe button looks like the one on the loaded map, and the Universe list's filter has a clear button, with Escape emptying it before a second Escape closes the list.
+- Settings' search now sits in its own row under the title, with a clear button and Escape to empty it like every other search, and the Show, Hide and Refresh buttons on the Controls page are accent links you can see focus on.
+- Back and Close stay in reach while you scroll a blueprint or a commodity, and the Star Map's and Settings' Back buttons sit on their own row above the page, as on every other page.
+- Market's commodities and your waypoints are now links, so a middle or Ctrl-click opens one in a new tab as Mining's and Blueprints' rows do, and while picking waypoints with Select the one open beside the list keeps its bar, so you can tell it from the picked ones.
+- When HorizonOS on your game PC or Dispatch isn't answering, Dispatch, Beacon and Settings now say so in the same yellow note the other pages use, and Settings' note offers Choose your game PC instead of "Find an agent"; notices that need a newer HorizonOS or a fresh sign-in are one plain line with their button.
+- Dispatch's and Beacon's call headings and section labels, and the Star Map's Labels menu heading, now match the other pages: the same bold title, and labels in the brighter grey.
+- Market, Settings and the Radio while it isn't connected now use the same page margins and spacing as every other page, a little tighter on a tablet in portrait.
+
+- The sign-in screen now says first that signing in is what lets you call for help, with a beacon or on the Radio, and that it takes a minute at UCI.
+- Empty, loading and failed lists say so the same way everywhere: Waypoint sets offer New set when you have none, Radio's Frequencies, Dispatch's filters and the Star Map's Universe list offer a way back out when nothing matches, Market says why the commodities didn't load, and a failed refresh of your sets no longer shows "[object Object]".
+- On Beacon, the type you pick is marked with a check and a thicker edge, the form says a beacon calls the crews on duty to you, and the note about signing in again for your RSI handle sits under Send instead of above the choices.
+- Beacon opens with its name at the top left like every other page, with your open call's code and where it stands beside it, and the form below keeps its own "Send a beacon" heading.
+- Market says how many commodities it lists beside its title, and the row of filter chips under its search only shows while a filter is on, with "N matches" beside them; Blueprints' Sort button and category list now look and behave like Mining's.
+- On the Waypoints page, Add and New set now sit at the end of the search and filter row beside Select, and New set asks for the name in a small box under the button; on Blueprints, Craft list moves to that row's end too.
+
+- The report sheet is a proper dialog you can use by keyboard, with every field named, buttons big enough to tap, and plain words throughout; Esc puts you back on the button that opened it.
+- Radio cards line up with each other whatever a radio is called: a long name stays on one line and ends in "…" (the whole name shows on hover), selecting a card no longer squeezes it, "Quiet" is said once, the push-to-talk key is labelled on the radio it talks on, and the "…" menu is gone, since Remove is on each radio's page.
+- Search has a button in the header, so a tablet can open it too; it is a proper dialog you can use by keyboard (arrow keys walk the matches, Esc puts you back where you were), says what each match is in words, and opens a place that isn't on the map yet once it has loaded instead of asking you to search again.
+- On the Waypoints page, Select now sits at the end of the search and filter row, like the other pages' buttons, instead of on an empty row of its own above your waypoints.
+
+- On Dispatch, the All, Needs crew and Mine filter and the On duty switch now sit in their own row under the title, as the other pages' controls do.
+
+- Radio cards line up with each other whatever a radio is called: a long name stays on one line and ends in "…" (the whole name shows on hover), selecting a card no longer squeezes it, "Quiet" is said once, the push-to-talk key is labelled on the radio it talks on, and the "…" menu is gone, since Remove is on each radio's page.
+- On the Waypoints page, Select now sits at the end of the search and filter row, like the other pages' buttons, instead of on an empty row of its own above your waypoints.
+- A tablet in landscape now shows your destination in the header, with its Clear button, shortening a long name to fit; the waypoint set and commodity board panels fit a resized window.
+- The header, the page list and the shared lists are easier to read: no text smaller than the app's smallest size, places and values in the brighter grey, the header's Clear and alerts buttons big enough to tap, and the catalogue version and game build gone from the header and page list (the game build is in Settings › About).
+- Reduce motion in Settings now calms the whole app, not only some of it; the page list shows each page's real shortcut (Alt+1 and so on, or yours) instead of its position, and is easier to reach by keyboard and screen reader, with a window title that names the page; Settings › Controls lists the / and , keys.
+
+- The Star Map's toolbar, zoom and bottom buttons show a clear focus ring and grow to touch size on a tablet, its filter and coordinate-menu rows are full-size, and Show everything or Navigation defaults in the filters can be undone.
+- On the Star Map, a waypoint says where it is the way the Waypoints list does, times read "2 min ago" with the exact time on hover, every coordinate has three decimals, and heights and measured distances are written like everywhere else in the app.
+- The Star Map's search box works like the other search boxes: it has a clear button, a screen reader names it and says how many places match as you type, and the Universe drawer's filter has a name too.
+
+- An update another device asks for has its own Not now button beside Install, and every message's close button is bigger and drawn.
+
+- Messages at the bottom of the window stay long enough to read, longer for longer ones, and errors or notices about a tool acting for you stay until you close them; their buttons are bigger and show where focus is, and a screen reader hears a broadcast alert once rather than again every minute as its countdown changes.
+- The way-back bar over the map and waypoints names where it goes and shows each step by its name, list rows mark the open one with the same bar everywhere, and text fields are taller with a clear focus ring.
+
+- Settings › Integrations says how long ago each token and paired device was made, with the date and time beside it, instead of only a bare date.
+
+- Times on Beacon and Dispatch read one way, "12 min ago", with the exact time when you point at them: a closed call says when it closed ("Resolved 19:51") and an open one when it came in, and a past call's steps and messages carry their date.
+
+- The Star Map's details panel and Universe drawer read more easily: their text is on the app's own sizes, nothing in the panel is smaller than 11 pixels, and labels, times and counts are no longer drawn in the faintest grey.
+- The Star Map speaks plainly: every place says Route here and Add waypoint, your own spot is Mark my position, contracts are Contracts everywhere, notes about where its data comes from are gone, and on a tablet measuring tells you to tap Measuring… to end.
+- Mining now says where a body is in full, "Moon of Crusader · Stanton" rather than "moon · Stanton", on an ore's page and among the bodies that have all of your ores.
+
+
+- Settings says each thing once: Connection's note only says it's trying again and what waits, Account's waypoints row only says what its buttons do, and a position that can't be placed says why at the row, what to do next, and offers Try again when that helps.
+- Every "are you sure" now works the same way: the safe choice comes first and has the focus, Escape keeps things as they are without closing the panel around it, focus returns to the button you pressed, and closing a call says "Closing the call…" until it is gone.
+- The way-back bar over the map and waypoints names where it goes and shows each step by its name, list rows mark the open one with the same bar everywhere, and text fields are taller with a clear focus ring.
+- On Dispatch, a second press on the duty switch or a call's priority while the first is still going through is ignored, so a quick double tap can no longer undo itself.
+- Every "are you sure" now works the same way: the safe choice comes first and has the focus, Escape keeps things as they are without closing the panel around it, focus returns to the button you pressed, and closing a call says "Closing the call…" until it is gone.
+- Market and Blueprints now use one word for one thing: trade rates and profits say aUEC, a trade's details read as sentences, the sort says "Best sale" like its column, a blueprint says "How to earn it", "Try All systems" shows only when it would help, and a craft list link on an older HorizonOS says that it needs an update.
+- A failed update now says in plain words what went wrong and what to do (check the connection, free some space, wait for the next build), with the technical text behind Details, on the update window, in Settings › About, in the update toast, and for an update of HorizonOS on your game PC.
+- Times read the same way everywhere, such as "4 min ago" or "2 h ago" rather than "4m", "1.5 h ago" or "40s", and hovering one shows the exact date and time.
+- Every "are you sure" now works the same way: the safe choice comes first and has the focus, Escape keeps things as they are without closing the panel around it, focus returns to the button you pressed, and closing a call says "Closing the call…" until it is gone.
+- Times in Market and Blueprints now read the same way as the rest of HorizonOS: "3 d ago" with the exact date and time on hover, prices say "typically reported 3 d ago", and a held blueprint says "Earned 3 d ago" with the date beside it.
+- When the Star Map can't load, it says why once, with the one button that helps (Try again, Sign in or Choose your game PC), and a contract board, a contract's description or "Show more" that fails to load now says so with Try again instead of vanishing.
+- The Radio's transmission log and each radio's "Heard on this radio" now say how long ago each was heard as well as the Zulu time, a radio's last talker shows the exact time when you point at it, and your shared plans say when they were made and until when they work.
+- Times read the same way everywhere, such as "4 min ago" or "2 h ago" rather than "4m", "1.5 h ago" or "40s", and hovering one shows the exact date and time.
+- Every "are you sure" now works the same way: the safe choice comes first and has the focus, Escape keeps things as they are without closing the panel around it, focus returns to the button you pressed, and closing a call says "Closing the call…" until it is gone.
+- Beacon's "What Dispatch will see" now tells the truth when you're landed (Dispatch gets the place, not your spot) or your last position is from another system, a past call has its Back to Beacon at the top, past beacons that didn't load have a Try again, and "People with you" is now "How many of you? (counting you)", shown to the crew as People.
+- A call's thread on Beacon and Dispatch now says "Loading the thread…" until it has loaded, and says why when it can't, instead of "No messages yet"; and crew with Dispatch open hear what the caller writes, read out for screen readers like Beacon's crew messages.
+- Every body and place on the Star Map has its own address, so Back steps between the places you picked, a reload stays where you were, and a link opens the place it names.
+- On the Radio, buttons are named by the words they show so voice control can say them, memories look the same in the tune dialog and on a radio's page, the level sliders and plan checkboxes match the rest of HorizonOS, and the band scope's tuning handle is easier to hit.
+- Enter now works in the Waypoints fields: it looks up or adds a share code, names a new set, renames one, invites someone and makes a share code; the code and invite fields have visible labels; and Beacon's choices move with the arrow keys and show where the keyboard is.
+- When HorizonOS on your game PC stops answering, Market and Blueprints say so and keep the last prices, blueprints and craft list on screen, with stars and marks waiting until it's back; anything that failed to load meanwhile loads again by itself when it returns, and Trade no longer quotes another ship's hold in its last line.
+- A call's place reads from the spot outward, as waypoints do ("Near Lorville, on Hurston · Stanton"), and numbers, money and distances are written the same way on every page and every device.
+- With a screen reader, the blueprint open beside the list is announced as current once, not twice.
+- A call's thread on Beacon and Dispatch now says "Loading the thread…" until it has loaded, and says why when it can't, instead of "No messages yet"; and crew with Dispatch open hear what the caller writes, read out for screen readers like Beacon's crew messages.
+- A radio's page now says in words why a voice's range is unknown, that a radio must be on to tune it, and that updating HorizonOS on your game PC brings Mute, instead of keeping each reason in a tooltip a tablet can't show.
+- On Settings › Controls a screen reader hears which action each key belongs to, "unbound" is readable, a key your game PC isn't watching says "Not watched" instead of "Disabled", binding a stick no longer repeats its countdown aloud, and why push-to-talk's Hold or Toggle can't change is in the row instead of a hover.
+- The Blueprints list now sits in its own titled panel like Market's and Mining's, and turns into cards by the room it has rather than the window's width, so it reads well beside an open blueprint.
+- Settings › Integrations says Saving…, Saved or Not confirmed with Retry under each change like the other game PC pages, no longer claims "No paired devices" before your game PC has listed them, and a sign-out your game PC didn't answer now says you're still signed in.
+- The Star Map's body facts now say "reading…" while they load, "couldn't read" with Try again when they fail, and "update to see" with one line asking you to update HorizonOS on your game PC when it is too old to show the law and contracts, so "—" only ever means there is nothing to show; on a tablet, the facts under a selected place now say which body they are for.
+- When the Star Map can't load, it says why once, with the one button that helps (Try again, Sign in or Choose your game PC), and a contract board, a contract's description or "Show more" that fails to load now says so with Try again instead of vanishing.
+- Times read the same way everywhere, such as "4 min ago" or "2 h ago" rather than "4m", "1.5 h ago" or "40s", and hovering one shows the exact date and time.
+- Every "are you sure" now works the same way: the safe choice comes first and has the focus, Escape keeps things as they are without closing the panel around it, focus returns to the button you pressed, and closing a call says "Closing the call…" until it is gone.
+- Updating HorizonOS works the same from Settings › About, the update toast and the update window: while Star Citizen runs, each says the update waits for it and offers Install anyway or Not now, the release notes read as a list everywhere, and the toasts say "HorizonOS on your game PC" instead of "the Agent".
+- A recipe part you can buy now shows its price the way Market does: the price each, where, which system and how old the report is, with Market's Route button and no "Verify" warning on every part.
+- Enter now works in the Waypoints fields: it looks up or adds a share code, names a new set, renames one, invites someone and makes a share code; the code and invite fields have visible labels; and Beacon's choices move with the arrow keys and show where the keyboard is.
+- When prices, trades, blueprints, your waypoints or your sets can't load, the message now offers the button that helps, such as Sign in, Choose your game PC or Update HorizonOS, instead of always Try again.
+- When HorizonOS on your game PC stops answering, Market and Blueprints say so and keep the last prices, blueprints and craft list on screen, with stars and marks waiting until it's back; anything that failed to load meanwhile loads again by itself when it returns, and Trade no longer quotes another ship's hold in its last line.
+- Waypoint sets no longer flicker "No sets yet" or "That set isn't here" each time they update: a failed update keeps the sets you had with a note saying so, the Sets tab says "Loading your sets…" the first time, bulk-deleting the waypoint you have open closes it quietly so Undo stays in reach, and while you select, other people's sets on the map can't be tapped open by mistake.
+- Trade from here now says "Type your hold to see trades" when your ship's hold is all it is missing, says it once instead of three times, calls a terminal "Nearest" only when your position placed it, and its From, In and number fields are named properly for screen readers.
+- The Star Map's details panel and Universe drawer are easier to use on a tablet and from the keyboard: section headers, a settlement's close button and the facilities toggle are full-size targets, lists grow to touch size under a finger, and every control shows a clear focus ring.
+- Choosing your game PC is now a proper dialog that keeps the keyboard inside it, as pairing does, each Connect button names its PC, and a typed address is checked field by field the way Settings checks it, so a pasted "192.168.1.42:7801" fills both fields.
+- When something can't load or save, every page now gives the same plain reason and the one button that helps: Try again, Choose your game PC, Sign in, or Update HorizonOS when the game PC needs an update.
+- The Radio's transmission log now opens as its own page, so it works on a tablet too (under More on narrow screens), and when the frequency list can't load your orgs' directory it says that one rather than the whole directory.
+- A radio goes by its name alone on the Radio: the frequency list no longer heads it "Talk radio 5" and the saved list shown while your game PC is away no longer numbers radios by their place in the list.
+- The Star Map works from the keyboard: Tab reaches the toolbar first, then the map, where the arrow keys move it, + and - zoom and Shift+F10 opens the actions for its middle, then the places as one stop you move between with the arrow keys.
+
+- The Radio's frequency list says while the directory is loading, and when it couldn't load says why with a Try again, instead of quietly showing nothing; a failed load is tried again the next time you open the list.
+- The sign-in screen names what your UCI account is for (waypoints, blueprints, beacons, Dispatch and the Radio), its Approve it at UCI link opens your browser from the desktop app, and its footer says which game PC you're connected to with a Change button you can reach easily.
+
+- Every page now says "Not connected" the same way, with a Choose your game PC button, and its loading, empty and error messages read in a brighter color with a bigger button; dialogs close with a bigger, clearer ×.
+- A crew member is now "Taking it", "En route" or "On scene" on Beacon and Dispatch alike, your ship, armistice and jurisdiction show on your beacon without opening "Tell your crew more", the call radio and your own beacon on the board each have a button that takes you there, and importing waypoints from a file can no longer give two of them the same identity.
+
+- The old Terminals page, switched off for some time, is gone: Market's terminal boards are the one place to see what a terminal trades, and the map no longer offers an empty Trade group.
+- Trade from here now says "Type your hold to see trades" when your ship's hold is all it is missing, says it once instead of three times, calls a terminal "Nearest" only when your position placed it, and its From, In and number fields are named properly for screen readers.
+
+- Choosing your game PC is now a proper dialog that keeps the keyboard inside it, as pairing does, each Connect button names its PC, and a typed address is checked field by field the way Settings checks it, so a pasted "192.168.1.42:7801" fills both fields.
+
+- Mining's list shows its table whenever the list has room for it, as Market's does, instead of switching to cards on every window under 900px wide.
+
+- When Link Protocol has no room for another radio of that kind, or a radio that only listens is keyed, the Radio now says so in plain words instead of the relay's own message.
+
+
+- When Mining can't load the ores of a place you picked, it says so in place of the last place's ores, with the reason and the button that helps, instead of showing the old ores under the new name, and Identify says why its ores didn't load.
+- When something can't load or save, every page now gives the same plain reason and the one button that helps: Try again, Choose your game PC, Sign in, or Update HorizonOS when the game PC needs an update.
+
+- Mining calls everything an ore and tracking "Track", Identify's reading field has a label you can still see while typing, an ore's Back names the ore it returns to, and "Has all of" names its ores even while your game PC is away.
+- The Star Map works from the keyboard: Tab reaches the toolbar first, then the map, where the arrow keys move it, + and - zoom and Shift+F10 opens the actions for its middle, then the places as one stop you move between with the arrow keys.
+- On the Radio, Space on a focused button or switch now presses it instead of keying your radio, and the window's shortcuts no longer act underneath an open dialog.
+
+
+- The Radio's warnings now say what happened and what to do in plain words, a refused channel is said once instead of twice, nothing pops up about reconnects the Radio sorts out itself, and the frequency list calls your memories "Memory 1" and organizations "Orgs" everywhere.
+- Sharing a channel plan stops you ticking more than the 16 channels a plan holds and says so, instead of quietly leaving the rest out; Copy code says when the clipboard can't be used; a waypoint share's code pasted into the Radio's plan import now opens it in Waypoints; and a long plan scrolls inside its dialog so its buttons stay on screen.
+- A commodity's page and every terminal's board now show the "Powered by UEX" badge and how old their own prices typically are, so the credit and the age stay in sight wherever prices do.
+
+- Dispatch now says what is really wrong instead of "Dispatch is for granted crews" while it is still loading, when HorizonOS on your game PC needs an update, when Dispatch can't be reached and when you need to sign in; the board stays up with a note when it may be out of date, and a call's link says to go on duty, or that the call is on its way, instead of showing nothing.
+
+- The game PC's setup screen reads like Settings, with each switch named for its question and the Game.log problem shown at the Game.log field, and reopened from the tray it says Save and restart and has a Cancel.
+
+- An ore you track or stop tracking while your game PC is away is now kept on this device and handed over when it is back, instead of being undone, and Mining says so in one line.
+- Clearing your craft list now asks first, with Cancel ready, and a star or a removal that HorizonOS on your game PC never answers now says "Not saved" instead of quietly flipping back.
+
+- Revoking one of your channel plans' codes on the Radio now asks first, with Keep it ready, since a revoked code stops working for everyone and can't be brought back.
+
+- On the Star Map, Esc closes one thing at a time: closing a menu, the Universe drawer or the Find field's text no longer also clears the place you had picked, and ending a measure in the System or Body view leaves your selection alone.
+
+- The Alt+number page keys now open only the pages in your sidebar, so they no longer reach Dispatch unless you're crew, nor the Director recording tool.
+
+- Mining says "Not connected" with Choose your game PC on its list, an ore and "Has all of" when your game PC is away, says what it is loading instead of empty column heads, and fills in by itself when your game PC comes back.
+- Pressing Sync now twice, or routing to a waypoint while a sync runs, no longer puts the same waypoint on your account twice, every Sync now says "Syncing…" while it works, and Settings counts unsaved edits among the waypoints waiting to sync.
+
+- A commodity's page now fits the panel beside Market's list on a wide screen: its best sale and cheapest buy sit side by side, with the Sell and Buy switch under them at every width.
+
+- Pairing a device has a Choose your game PC button for when the address in use isn't yours, and a refused code now says it may also be too many tries, so wait a minute before typing it again.
+
+
+- Mining's Identify no longer says "Nothing tracked yet" while the ores you track are still loading, and it and a blueprint's page now say "Not connected" with Choose your game PC when your game PC is away, instead of loading forever.
+
+- The Radio's tune dialog no longer closes when you use Browse's Filters, keeps the keyboard inside it and hands it back when it closes, and says under each field why Apply is waiting, such as a missing passphrase or name.
+- The in-game overlay page says "Hidden by its key" while the overlay is hidden, its Command row opens Command's key on Controls, your position now lives on Settings › Position alone with its Clear button, and push-to-talk's Default also puts Hold or Toggle back to the Agent's default.
+
+- You can share a waypoint set with someone by their RSI handle: they join the next time they open HorizonOS signed in, the set's settings show who is still waiting and for how long, and people added by username before stay listed.
+- Waypoints now say where each spot is the way players do, "Near Lorville · 4.6 km", in the list and on the waypoint's page, falling back to the planet or moon when nothing named is close, a set's waypoint says who added it and when, and when you're landed, Mark my position says plainly that the position is the place's and to type /showlocation for your own spot.
+- Every setting that differs from its default now has a Default button, including those kept on the game PC (with an up-to-date Agent), each Settings page has "Reset this page", and every page shortcut can be found by search.
+- A Dispatch call's thread now shows new messages as soon as they're sent instead of checking every 8 seconds, and a crew member who goes off duty still sees the calls they're on, with their threads kept up to date.
+- Settings search finds every key on its own ("mute" finds both mute keys, and a radio's own key opens its folded group), the arrow keys and Enter pick a result, and a search with no match points you to the page that comes closest.
+- Market shows each commodity's margin, best sale less cheapest buy, in the Prices list and on its page, with a Margin order to rank by it, whenever the server sends it, a commodity left off the list for want of a recent price still turns up under your search, and every failed load now has a Try again button.
+- Settings speaks plainly: Connection no longer repeats its status in rows and only adds what was lost and what still works, Audio's Refresh list sits beside the microphone, Star Map's "POI counts in tree" is "Place counts in the list", Crowd data drops the game data version, and a fix from where you're landed says so without mentioning the log.
+- A Dispatch call now offers exactly the buttons Dispatch says you may use on it, so a dispatcher can also close a call as resolved without being on it, and a button that would be refused no longer shows.
+- Radio shows the right distance to other players in every system, and says "Range unknown" once your position is more than 30 minutes old.
+
+- Every button and field in Waypoints, its share, import and set dialogs included, is now big enough for a finger, their labels are easier to read, fields are named for screen readers, and Add to set looks like the buttons beside it and says why when nothing can be added.
+
+- On a tablet Settings opens on its list of pages and each page fills the screen with a Back button, on a mid-sized window the pages fold into one button so the settings get the width, and every page keeps its name in sight and remembers where you scrolled.
+
+- Every step of your beacon now shows when it happened, so you can tell a call that is moving from one that is stuck, crew messages reach your call as soon as they are sent instead of up to 8 seconds later, and a refused beacon or cancel says exactly why.
+- Market's Prices list loads in one go instead of page by page once both HorizonOS on your game PC and the server are up to date, and the list's Terminals column is gone to make room for the margin.
+- Each Settings page now opens with its answer: what you're linked to and whether you're in a shard, which microphone and speakers are open, your push-to-talk key, whether the overlay is showing, your last fix, and who is signed in; pages say "Kept on the game PC" or "Kept on this device", and About shows just the app and game builds.
+- Market keeps the list in sight: a commodity opens beside the list on a wide window, slides over it on a narrower one and fills a tablet's screen with Back, every terminal has one large Route button instead of small Map and Route to links (Map is on the terminal's board), every button is big enough for a finger, and illegal goods wear a red "Illegal" tag rather than the amber an old price uses.
+- Closing a Dispatch call as a hoax or as caller gone now asks right there on the call, saying what follows, with "Keep the call open" ready as the safe answer and Escape to back out, instead of a browser pop-up.
+
+- Dispatch's empty, off-duty and no-role screens each say what's happening in one sentence with one button (Go on duty, Open Beacon, Find your agent), and a screen reader now hears what moves on the board once each, such as "New P2 Urgent rescue call on Daymar" or "Ines_Marlowe is en route to the rescue on Daymar", while the waiting times stay quiet.
+
+- Deleting several waypoints at once now offers Undo for a few seconds, revoking a share code or a set invite and taking someone out of a set ask first, and Share no longer has "Copy as text".
+- Closing a Dispatch call as a hoax or as caller gone now asks right there on the call, saying what follows, with "Keep the call open" ready as the safe answer and Escape to back out, instead of a browser pop-up.
+- A change on the Audio, Controls, In-game overlay or Position page in Settings now says Saving…, then Saved, right under the setting you changed, and if the game PC never confirms it the setting goes back to what the game PC has and offers Retry.
+- Trade from here asks its question in one line, "From Lorville L19 · in a reference ship · 1,536 SCU · Elevator · legal only", with Change to open the full form and Done to fold it, and the trades now keep themselves up to date, so Ask again is gone.
+- Sets in Waypoints say whose each set is, who else is in it and what you may do, have an On map switch, and every waypoint in a set opens a page of its own where you can route to it, show it on the map or copy it into your own waypoints, and an editor can take it out of the set after confirming.
+- Trade from here says each thing once: the best trade is marked in place as row 1 instead of repeated in a card above, the line over the list says once that most trades pay only once (each such row wears a small "once" tag, with its own figure under More), a loop's time reads "round trip", and Market's header has one line saying how old the prices typically are instead of two clocks.
+- Settings › Controls says once, at the top, where keys work, how to change one and that F13 to F24 never clash, so each row keeps only its own line, and the level and size sliders can be dragged from anywhere on a finger's height.
+- Settings is easier to read and to use with a finger: help text is brighter, every button, menu, switch and field is big enough to tap, a changed setting has a Default button to put it back, and a joystick binding names the stick ("VKB Gladiator NXT EVO, button 12", or "A joystick" when its name isn't known), even with the Agent away.
+
+- A call's thread on Dispatch and Beacon is no longer a small box with its own scroll: it scrolls with the call, brings each new message into view while you're at the end of it, checks for new messages as soon as you come back to the window, and Enter sends while Shift+Enter starts a new line, without sending in the middle of typing Japanese, Chinese or Korean.
+
+- A waypoint now opens on a page of its own beside the list on a wide window, over it on a mid-size one and in its place on a tablet, with Route to first, where it is in words and coordinates, its note, kind and sets, a labelled edit form whose Save stays in view, and Delete set apart, while the list's rows simply say what each waypoint is, where, its kind and age.
+- Your beacon's details now save themselves: each answer goes to your crew the moment you choose it, the people with you have − and + buttons, what you type saves when you pause or move on, and a line says when it last saved or why it didn't, with Try again.
+- Settings is easier to read and to use with a finger: help text is brighter, every button, menu, switch and field is big enough to tap, a changed setting has a Default button to put it back, and a joystick binding names the stick ("VKB Gladiator NXT EVO, button 12", or "A joystick" when its name isn't known), even with the Agent away.
+- On a tablet or a narrow window, a Dispatch call now opens over the board or in its place with a Back button, it docks beside the board only where both fit, and every button on a call, Copy, Send and the priority choice are big enough for a finger.
+- Beacon is easier to use on a tablet: Send now sits straight under the type you pick, your call stands in two columns on a wide window with its progress and crew on the left and the messages and details on the right, every button and answer is big enough for a finger, and hints, crew states and times are easier to read.
+- A commodity's page now opens with where it sells for the most and where it costs the least, each with its terminal and how old the price is, then the two lists, side by side on a wide window and one at a time behind a Sell / Buy switch (Sell first) on a narrower one, eight rows each with the rest a tap away.
+- Waypoints has one toolbar: search, Mine or Sets, a Filters menu for place, kind and waiting to sync with each filter shown as a removable chip, and Sort, while one Add button marks your position, opens the map or imports, Kind now uses the same words as the list, sets you show on the map also appear under Mine, and the toolbar's Share has gone in favour of sharing a waypoint or a selection.
+
+- Each call on the Dispatch board now says how urgent it is, what and where, how long the caller has waited and who is on it ("Nobody yet" in amber), new calls are marked New until you open them, and one toolbar holds the On duty switch, the crew count and an All / Needs crew / Mine filter.
+- Every beacon now has its own address, the call in progress and each past one, so Back, a reload or a link opens it, and your past beacons are folded under the send form as "Past beacons" with a count, each showing its date.
+- With no Agent connected, the Audio, Controls, In-game overlay and Position pages in Settings show what the Agent last reported and how long ago, read-only, or "———" if no Agent has been connected yet, instead of made-up values like 100% and "unbound", and a key the Agent didn't report says so.
+- A Dispatch call now opens with one sentence and one button for what to do next (Take this call, then En route, On scene and Resolved), with "Acknowledge only" beside it until someone takes the call, the Spectrum steps once you're on it, and Caller gone and Hoax apart at the bottom under "Close the call".
+- Your call on Beacon now leads with what is happening, such as "Help is on the way" and how many crew are coming, then where you are, with the call's code small beside its type; the friend-request steps show only while help is still coming, and the details no longer repeat the people with you or show your server.
+- Every waypoint and set now has its own address, so Back, a reload, a link and search open it, and coming back from the map finds the Waypoints list with the same search, filters and scroll.
+- Beacon now tells a screen reader what happens to your call as it happens, once each: when a dispatcher sees it, who is taking it, when your crew is on the way or has arrived, how it ended, each new crew message, and when Dispatch or your game PC stops or starts answering; after you send, the focus moves to your call.
+- Market's Prices list has one toolbar: search, Prices or Trade from here, Filters for where to look, legal goods only and goods someone sells, and Sort, with each filter that is on shown as a chip you can remove and a live count of what the list shows.
+- When the Agent goes away, Settings › Connection now says it lost the Agent and how long ago instead of "No agent found", and stops listing the addresses it used to be reachable at.
+- Dispatch speaks plainly: priorities read "P1 Critical", "P2 Urgent", "P3 Routine" and "P4 Low", a call says "Same server as you" or "Another server" with the server id behind a Copy button, ships have readable names, and the thread asks crews to "Message the caller and crew".
+- Cancelling a beacon now asks first, right where you pressed it, with "Keep my beacon" as the default, and the cancel button has moved up beside your call's progress and crew, away from the message box.
+- A mistake in Settings now shows in red under the setting it is about and is read out once: a wrong agent address marks only the field that is wrong, and a microphone or headset that won't open says why in plain words, with a Try again button.
+- A quiet microphone is no longer sent as silence: voice isolation now recognises speech at lower levels, a microphone on one input of a two-input audio interface is sent at full level instead of half, Settings › Audio can pick which channel is the microphone, and the talk bar says "No speech heard" when a transmission went out silent.
+- A radio is tuned when the Radio says so: it shows "Tuning…" until Link Protocol has taken the frequency and "Not tuned" with the reason if it couldn't, a busy relay is retried instead of leaving the radio quietly on the old frequency, and starting the Agent with many radios no longer gets most of their tunes refused.
+- Push-to-talk no longer cuts out mid-sentence when a mouse button or key flickers on release, opening HorizonOS again brings back the window already open instead of starting a second one, the Agent's log now says which version wrote it, and stations are asked for by name, which some stream servers require.
+- The Radio no longer draws signal bars for someone it hears nothing from: the meter shows the real level once their audio arrives, and says "No audio" (and a screen reader hears it once) when Link Protocol announces a talker but sends no sound, as it does for one out of range; Settings › Audio now describes Link Protocol's range as the star system's own (about 140 Gm in Stanton) rather than 40 Gm.
+- Waypoints no longer claims you have none when your account can't be read, marks only the waypoints still waiting to sync, and has a Waiting to sync filter to find them.
+- When a beacon doesn't go out, Beacon now says why and what to do next, keeps what you picked with Try again and Open Radio beside it, and says it aloud to a screen reader. While sending, the Send button keeps its colour and words and shows a spinner instead of greying out, and a failed cancel says your beacon is still open.
+- Every Market page now has its own address, a commodity, Trade from here and a terminal's board alike, so Back, a link or a reload opens it, Market always opens on Prices, and coming back to the list finds your search, order and place in it as you left them.
+- Settings names every key as it is printed on your keyboard ("]", "Ctrl+K", "Alt+1", "Mouse 4" rather than "BracketRight" or "Ctrl+KeyK"), a screen reader and the hover say it in words, and a stick is listed by its name alone.
+- Every Dispatch call now has its own address, so Back, a link or a reload opens it, and a crew member on duty gets a notice for each new call wherever they are in the app, with "Open call" taking them straight to it.
+- Waypoints speak plainly: a set says whose it is and whether you can view or edit it, Mark my position names the spot after the nearest place without a note about how it was marked, "0 m up" is gone, and a failed share, invite or set change now says what went wrong and what to do.
+- Market speaks more plainly: a terminal's board shows only the name you know it by, the ship hints and loading choices no longer explain where their figures come from, the footnotes about how prices are reported and how buyers refill are gone, and a failed load says what didn't load and what to do.
+
+- Beacon now says when it can't send and what to do instead: it asks you to update HorizonOS on your game PC if that is too old for beacons, warns above the send form when Dispatch or your game PC isn't answering while still letting you try, keeps a call in progress on screen with a note that it may be out of date, and offers the radio wherever it can help.
+- Voice and macro tools can now hear what happens as it happens (an alert going up or ending, which radio is selected, when you start and stop talking, your beacon being sent or answered, a call radio offered), mark a waypoint where you are, open a page in HorizonOS, cancel your beacon, and call for help or join a call radio, which always waits for you to say confirm within ten seconds and shows a message in HorizonOS naming the tool. The VoiceAttack profile knows them too: "mark a waypoint", "open the radio", "cancel my beacon", and "call for help" or "accept the call" followed by "confirm".
+- When you ask a voice or macro tool for your radios, or tune one, it now tells you if a radio is still tuning or failed to tune, instead of saying it is tuned before the relay has taken it.
+- AI assistants on your gaming PC, like Wingman AI, can now use HorizonOS once you turn on voice and macro control and give them a token: they can tell you where you are and read the alert and your radios, tune, select, mute and set the volume of your radios, switch the overlay, mark a waypoint, open a page and cancel your beacon, but they can never send a beacon, join a call radio or talk on your radio for you.
+- Voice and macro control: a new Settings page, Integrations, turns on a local connection that lets tools on your gaming PC, like VoiceAttack or a macro pad, talk on, tune, select, mute and set the volume of your radios, read out your position, the current alert and your radios, and switch the overlay's layout, each tool with its own token you can revoke, and the same page now lists your paired devices so you can disconnect one with a click.
+- HorizonOS now installs horizonos-control.exe, a small program VoiceAttack, VoiceBot or a script can run to give HorizonOS a command and get back a sentence to speak, and every release comes with a ready-made VoiceAttack profile, HorizonOS-VoiceAttack.vax, so you can ask where you are, hear the alert and your radios, select, mute and turn your radios up and down, and hide or show the overlay by voice.
+
+- Blueprints opens a blueprint and the craft list the way Mining opens an ore, sliding over the list on a mid-size window and docking beside it on a wide one, and a blueprint opened from the craft list now says "Craft list" on its back button.
+- Reading your position from the game's debug overlay now works during quantum travel, from the third read of the jump on, and picks up where you arrive as soon as you stop instead of a minute later.
+- Every radio opens its own page again, including one that said "No such radio", and any radio can be removed from its strip's menu.
+- Every control on the Radio is now big enough for a finger and every label easy to read, a talker's name is never cut off, the toolbar stays on one line by folding Add radio and Plans into More when it runs short of room, and an empty memory in the tune dialog says "Save here" and saves with one tap.
+- The Radio shows your next and previous radio keys in its toolbar and each radio's own talk key as printed on the key ("]" rather than "BracketRight"), a screen reader now hears each change once ("Transmitting on SQUAD", "Ines_Marlowe on WING", "WING quiet", "Link Protocol down"), and a muted radio no longer says someone is talking on it.
+
+- Pairing is harder to break into: the Agent now locks out a device that enters too many wrong codes, refuses connections from web pages that aren't HorizonOS, keeps the same code on screen while you type it, and gives each paired device its own name so `agent-cli devices` lists them and `agent-cli revoke <id>` disconnects one at once without a restart.
+
+- The Radio has a band scope across the top that shows every channel you know on the band: your radios light up green with the talker's name while someone talks and amber while you transmit, stations show their listeners, clicking one of your radios opens it, clicking any other channel offers to tune a radio there, dragging across it tunes the selected radio, and Zoom picks the whole band or just around your radios.
+
+- Frequencies is now its own page on the Radio, beside or over your radios, with a search, one row of kinds (Channels, Stations, Directory, Org) and Filters for Talk and listen, Listen only and Call only; each frequency has a "Tune on…" menu of your radios and "Add a radio here", and "Browse frequencies" on a radio's page tunes that radio straight away.
+
+- Every talk radio now shows its last five minutes of talk as a lane of bars, you in amber and others in green, newest at the right, and pointing at a bar, tapping it or reaching it with the keyboard says who talked, for how long and how long ago.
+
+- While a Starcomm Alert is being spoken, the Radio shows it once in a red banner at the top with where it is about, a link to every active alert and a Mute alerts button; the alert receiver is now an ordinary listen radio with its level and ear on its own page, and alert pop-ups on the Radio sit above the radios instead of covering them.
+
+- Each radio is now a channel strip that says first who is talking on it and for how long (or who talked last), with its voice meter, level, ear, Mute and talk key, lying down as rows on narrower windows, and selecting one opens its own page with tuning, eight memories you can save with a tap, encryption, what was heard on it, and Move up, Move down and Remove; the Expand button is gone.
+
+- You can now tune a radio digit by digit: point at a digit of its frequency and turn the mouse wheel, drag it up or down, or use the arrow keys, and the radio tunes once you stop; click MHz or press Enter to type a frequency instead.
+
+- The Radio has one toolbar with Frequencies, Add radio (which asks whether you want to talk or listen and shows how many of each you have left), Plans and Log, and the "?" buttons are gone: what each half is for is now said when it is empty.
+
+- Each radio now shows a lamp with a word for what it is doing (On air, Hearing, Playing, Quiet, Muted, Off or Not connected), power is a real On/Off switch, Mute stays pressed while the radio is silent, and spoken alerts turn on and off with the same switch.
+
+- The Radio now speaks plainly: alerts being spoken read "Starcomm Alert", systems go by their names such as "Stanton", and channels say "Listen only", "Call only", "Anyone can hear you" or "Encrypted" instead of RX, TX and ENC.
+
+- The Radio's talk bar now fits at every width, always says which radio and frequency your key talks on, shows ready, on air, can't talk and not connected in their own colours, warns "Not encrypted: press twice to talk" only after your first press, and alerts no longer cover it.
+
+- When the Link Protocol voice link drops, the Radio now says "Link Protocol down · retrying" in red at the top, greys out the radios that need it with "Not connected", and stops showing anyone talking, transmitting or on air until the link is back.
+
+- The Star Map shows a small "5.0 PTU" note in its bottom bar while the map shows 5.0 PTU data, and it goes away once the map shows the LIVE game.
+
+- In Mining, an ore or Identify now opens beside the list on a wide window, slides over the list from 900 to 1200 pixels wide, and takes the whole screen below that, so the list stays where you left it and the ore you opened stays highlighted.
+
+- An ore's page in Mining now lists the places where its rock is most common first, saying how common it is there, such as "Agricium rock is 28% of the ship-mineable rocks on Cellin", with "Rare" under one in ten; gems say how often a cave grows them instead of a cave count, and the two named asteroid fields go by their names.
+
+- Each ore in Mining's list now shows what its rock scans at, how it is mined, how many bodies hold it and a "Refines into" link to the blueprints that use it, and you can star it right there.
+
+- Mining's list has one toolbar: search, All, Ship, Hand or Vehicle, a Filters menu with Place, Tracked only and the new "Has all of" for the bodies that hold every ore you pick, a Sort menu with Scan mass, and Identify with your tracked count, while each filter shows as a chip beside how many ores match.
+
+- An ore's page in Mining now opens with what its rock scans at and its multiples, then the bodies and fields where it has its own rock with its bands said once, and folds the places where it is only a trace under one line you can open.
+
+- Mining's Identify opens with a large reading field ready to type in, answers in one sentence such as "Borase, three rocks (3 × 3,570).", and lists your tracked ores from the lightest rock up, saying whether they are Stanton or Nyx I rocks.
+
+- Each ore, Identify and the bodies with all of your chosen ores now have their own address in Mining, so Back returns to where you were with the list's search, filters and place in it kept, and a link to an ore opens it.
+
+- Mining speaks plainly: Nyx I's rocks are called Nyx I rocks, Nyx I says "Not on LIVE yet", asteroid fields read "Asteroid field" and their system, and an error says what didn't load and to try again.
+
+- Settings › Appearance has a new Interface size, from 100% to 200%, that makes all text and controls in the HorizonOS window bigger on a large or high-resolution screen.
+
+- On a wide screen the Radio's talk radios are wider and fill the row, three beside Listen, and a commodity's prices show where to sell it beside where to buy it from 1200px wide.
+
+- On a very wide screen every page but the Star Map now keeps its content to a comfortable width in the middle of the window, so a blueprint opens right beside its row instead of at the far edge.
+
+- Star the blueprints you want to craft and the new Craft list adds up every material they need, with where to mine each one, and it is the same list on every screen paired with your game PC.
+
+- Mission titles on a blueprint's page read as the game shows them where the game's own data fills them in, and the words that stand in for the rest are more fitting, such as "a rank" or "a ship".
+
+- When you open the Blueprints list from Mining for one material, each blueprint now shows how much of it it needs, such as 4.28 SCU or 2 units.
+
+- On a wide screen a blueprint now opens beside the Blueprints list instead of in its place, and on a tablet its recipe fits without scrolling sideways.
+
+- Each row of the Blueprints list now says who hands the blueprint out and your odds, such as "Contracts · Headhunters, 1 in 7 rewards", and the blueprint's page leads with the same way.
+
+- A blueprint now opens on the answer: whether you have it and the best way to get it in one sentence, with its missions under it, then the recipe with its craft time and total amount.
+
+- The Blueprints list is easier to scan: each row shows one held mark, what the blueprint is, the best way to earn it and its craft time, says what it makes only when that differs from its name, and each name is a link that works with a keyboard and a screen reader.
+
+- The Blueprints list has one toolbar: search with a clear button, Held, a Filters menu for how to earn it and the category, and a Sort menu, with every active filter shown as a chip you can remove.
+
+- Each blueprint now has its own address, so Back returns to the list with your filters and place in it kept, and a link to a blueprint opens it.
+
+- Blueprints read as plain words: mission titles say "at a location" instead of showing a code, nothing shows an internal name, and the notes about where the data comes from are gone.
+
+- Blueprint recipes show how ingredient quality moves each stat as a percentage, such as −40% to +40%, instead of a raw factor, and item counts like ×10 no longer lose their last zero.
+
+- The Star Map's body details and overlays no longer carry notes about where their data comes from.
+
+- Nyx I's detailed map tiles load again when you zoom in.
+
+- Fewer overlapping names at every zoom: region names, your position and place names no longer print over each other, and All shows every name that fits.
+
+- See Nyx I's biomes on the map: a new overlay in Layers.
+
+- The map's toolbar is the same in every view, labels and zoom have their own places, and search works in System and Body too.
+
+- Settlements show as one marker with a count. Select one to see every place in it.
+
+- Reading your position from the game's debug overlay now succeeds far more often: minus signs the text reader misreads are taken from the picture instead, and the overlay's lines are found behind busier scenery.
+
+- While HorizonOS reads your position from the game's debug overlay, its own in-game panels keep out of the top-right corner (anything you put there shows at the bottom right instead), so they no longer hide the text it reads.
+
+- New in Settings › Position, off by default: HorizonOS can read your position every 5 or 10 seconds from the game's own debug overlay (type r_displayinfo 1 in the game console), so you no longer have to type /showlocation, and a status line says when it last read and why a read was refused.
+
+- Map layers are simpler: one colour overlay at a time, with its legend.
+
+- Place names on the Star Map are readable on any ground, region outlines are visible, and coordinates moved from under every name to the place card and the marker's tooltip.
+
+- Stations and outposts in the System and Body views say what they are instead of a code.
+
+- The System view no longer shows your position in a system you are not in.
+
+- With the scanner reader turned on, reading the mass while you mine now takes one processor core for a moment instead of all of them, so it costs far less of the processor the game is using.
+
+- On a wide screen the map's details now sit in a panel docked beside the map, with what you selected, where you are, your destination and the body in one place, so nothing covers the map's controls any more.
+
+- On a tablet the details are a sheet under the map: its first height shows the name and the six facts, and one tap opens it to Route here, Mark and Contracts buttons with the body's sections one at a time.
+
+- The map's body card is rebuilt to be read at a glance: six facts at the top (air temperature, pressure, oxygen, law, sites and weather), then Environment, Ores, Life, Regions and Contracts sections that each say what they hold while folded and stay open or closed as you left them.
+
+- A body's air is now a bar with every gas listed by its full name and formula, such as Nyx I's 78.09% nitrogen, with a note when the game's shares do not add up to the whole air.
+
+- Nyx I's climate ranges are now shown, -10 to 40 for temperature and 0 to 2,500 for rainfall, marked "no unit" because the game files do not state one.
+
+- Ores on a body are a table you can sort by density, name or rock mass, with the Mining star to track one, and Nyx I's plants are grouped by the habitats they grow in.
+
+- Creatures, plants and terrain read as names rather than game file names, such as "Marok · birds, forest" and "Salix (dead)".
+
+- A body's contracts can be filtered by type and to legal ones only, with contracts that share a title folded into one line and illegal ones marked.
+
+- Nyx I's regions are listed by sector, with each one's faction and number of sites.
+
+- HorizonOS now recognises the Nyx I place you have landed at from the game log, such as Rider's Capital, once Atlas carries those places' ids, and Stanton's few places whose game names hold a space or an apostrophe, such as the security posts on Cellin, so the Radio and the map know where you are without /showlocation.
+
+- The map's legend and status no longer print over each other: every view has one bar along the bottom with the status on the left and a Legend button on the right, the legend opens as a panel above it, and how to drive the map is behind the bar's "?".
+
+- Place names on the map no longer hide under the toolbar, the zoom buttons or the legend.
+
+- The Filters button and the map's status now agree on how many places are hidden, and a place is counted once, so Nyx I no longer claims to hide more places than it has.
+
+- When the Mining list can't load, it now has a Try again button, as an ore's page already did.
+- HorizonOS understands the date-based version numbers it is moving to (such as 2026.11.23-ptb), so the update prompts and the Agent's own update check keep offering the newest build when the numbering changes.
+- Versions are now the date of the build: PTBs are numbered like 2026.11.23-ptb (a second build that day is 2026.11.23-ptb.2) and stables like 2026.11.25. A window older than this build may not say when its Agent is newer; Settings › About still offers the update.
+- On Windows, an update now downloads straight to disk and picks up where it left off if the connection drops, a stalled download no longer hangs, and the window and the Agent share one download and one check of its signature.
+- An update you chose to install now waits while Star Citizen is running or a radio is transmitting, says so in the window and the tray, and installs by itself once you're done; the update window still has Install anyway.
+- Update the Agent from another device now asks on the game PC first ("Laptop asked to update HorizonOS"), which you can answer with Install or put off, and the request lapses after ten minutes.
+- An update is only installed when its signature covers the exact version and channel it was offered as, so an older build can never be passed off as a newer one.
+- PTBs are no longer built automatically every morning: each one comes out when it's ready.
+
 ## 0.3.0-ptb.72 — 2026-11-20
 
 - The map's place and body cards list the contracts offered there, such as Nyx I's 503, with who gives each, its board, the standing it asks, what it pays when the game says and whether it is illegal; tap one for its briefing, and switch on unreleased contracts if you want to see those too.
