@@ -4,6 +4,20 @@ Newest build first. PTB builds are numbered `<next stable>-ptb.<build>`,
 one build counter that never resets; a stable is a PTB promoted as it was.
 The same notes appear on the update screen in the app when a build is offered.
 
+## 2026.12.1-ptb — 2026-12-01
+
+- Beacon now has a "We're done" button once a crew is on scene with you, beside Cancel: it asks "Mark this call as resolved?", tells the crew, and ends the call as resolved instead of cancelled, with no wait before you can send another beacon. Cancel stays, in quieter red text. Where Dispatch can't do it yet, you see Cancel alone, as before.
+- The Star Map's "Save to" for one of your organization's sets now asks for the waypoint's name first, with an optional note and kind: nothing reaches your organization until you save, Cancel leaves no waypoint behind, and if your organization refuses or can't be reached the form stays open with what you wrote.
+- The Star Map's right-click menu now shows the whole of "Save to" with the set and its organization, and stays on the map when opened near its right or bottom edge; the outline around the field you are typing in is no longer cut off when editing a waypoint; and setting up an organization's plan no longer says a channel you haven't been given is skipped after you chose to give it a radio.
+- Waypoints and the Star Map now show the waypoint sets your organizations keep in Stratax, grouped under each organization: if your organization lets you edit a set you can rename, annotate and remove its waypoints, add your own waypoints or a spot on the map to it, and save a copy of any of them as a waypoint of your own. An officer who sets who may edit a set sees their organization's sets like everyone else, and one set or waypoint the Agent can't read no longer hides the rest.
+- The Radio's Import plan now lists the channel plans your organizations publish in Stratax: pick one to set it up on your radios, and it tells you when a plan has an update, is no longer shared, or has a channel your organization hasn't given you yet.
+- The Agent can now read the channel plans your organizations publish in Stratax, ready for the Radio to offer them in a coming build.
+- The Agent can now read the waypoint sets your organizations keep in Stratax, and add, edit and remove a set's waypoints as you, ready for the Waypoints page to offer them in a coming build.
+- Beacon and Dispatch now show the organization a crew member is flying for, after their handle, when they hold one of their organization's dispatcher or responder seats, and Dispatch's heading shows yours beside your role.
+- A new key in Settings › Controls, Save what the screen reader sees, keeps the screen reader's next few frames on your game PC when the scan mass or your position reads badly, so they can go with a bug report; of the top-right corner it keeps only the lines it reads, with your handle and everything else blacked out.
+- The screen reader reads the scan mass again in the current game build, which draws the scanner's numbers with red and cyan fringes, and it no longer takes the compass's numbers for a mass when no rock is scanned.
+- When a contact's name and distance slide over the scan mass, the screen reader now waits for them to move off instead of reading a wrong number, such as 1,800 for 6,800.
+
 ## 2026.11.25-ptb — 2026-11-25
 
 - The Radio's cards now keep one width however many radios you have and whether a radio's details are open, talk, listen and Starcomm Alert cards are laid out alike so their controls line up, listen radios sit in their own section under your talk radios, and each card is shorter, with who's talking on one line.
