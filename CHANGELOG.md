@@ -4,6 +4,10 @@ Newest build first. PTB builds are numbered `<next stable>-ptb.<build>`,
 one build counter that never resets; a stable is a PTB promoted as it was.
 The same notes appear on the update screen in the app when a build is offered.
 
+## 2026.12.1-ptb.2 — 2026-12-01
+
+- Fixed 2026.12.1-ptb opening on an empty black window: the Star Map, the first page HorizonOS shows, failed to draw until a planet or moon was in focus, and took the whole window with it.
+
 ## 2026.12.1-ptb — 2026-12-01
 
 - Beacon now has a "We're done" button once a crew is on scene with you, beside Cancel: it asks "Mark this call as resolved?", tells the crew, and ends the call as resolved instead of cancelled, with no wait before you can send another beacon. Cancel stays, in quieter red text. Where Dispatch can't do it yet, you see Cancel alone, as before.
