@@ -1,75 +1,68 @@
 # HorizonOS
 
-A companion interface for Star Citizen. An **agent** runs on the machine
-with the game on it — tailing `Game.log`, watching the clipboard for
-`/showlocation` coordinates, holding your UCI (Aegis) session, and owning
-the microphone and headset for voice. An **interface** draws all of that,
-and doesn't have to run on the same machine.
+HorizonOS is a companion app for Star Citizen, by Apex Starcomm. It gives
+you radio with range on Link Protocol, our own voice network, plus a live
+star map, blueprints, mining and trade runs on a second screen, and an
+overlay over the game.
 
-This repo hosts built installers and release notes only. The source lives
-in a private repository.
+This repository holds the builds and their release notes. What HorizonOS
+does, with screenshots and tutorials, is at
+[horizonos.space](https://horizonos.space).
 
 ## Download
 
-### Stable
+Get HorizonOS from **[horizonos.space](https://horizonos.space)**. Its
+download buttons always give you the current build.
 
-[![Latest stable release](https://img.shields.io/github/v/release/apexstarcomm/horizonos-releases?label=stable&style=for-the-badge)](https://github.com/apexstarcomm/horizonos-releases/releases/latest)
+Install it on the PC that runs the game: Windows 10 or 11, 64-bit. You
+sign in once with your UCI account, the Apex Starcomm sign-in, from the
+app. The screen can stay on a second monitor, or run on another Windows or
+Linux computer or a tablet on your network, paired with a six-digit code.
+Each build also comes as a Linux AppImage.
 
-### PTB (Public Test Build)
+HorizonOS updates itself, with the release notes shown in the app. Every
+build is also listed under
+[Releases](https://github.com/apexstarcomm/horizonos-releases/releases),
+and what changed in each one is in [CHANGELOG.md](CHANGELOG.md).
 
-[![Latest PTB release](https://img.shields.io/github/v/release/apexstarcomm/horizonos-releases?include_prereleases&label=PTB&style=for-the-badge)](https://github.com/apexstarcomm/horizonos-releases/releases)
+## Stable and PTB
 
-Stable and PTB install side by side under separate names, so running one
-never disturbs the other. PTB gets new features first, in exchange for
-occasional rough edges.
+There are two channels. They install side by side under their own names,
+so running one never disturbs the other.
 
-What changed in each build is in [CHANGELOG.md](CHANGELOG.md), and on the
-update screen in the app when a build is offered.
+- **PTB**, the Public Test Build. New features land here first, with the
+  occasional rough edge. Installs as HorizonOS PTB and updates itself when
+  a new PTB ships.
+- **Stable**, the build to run for a session that matters. Every stable is
+  a PTB build that was tested and then promoted. Installs as HorizonOS and
+  updates itself when a new stable ships.
 
-## Installing
+The first stable build has not shipped yet. Until it does, the PTB is the
+build to run.
 
-1. Download the installer `.exe` from a release above.
-2. Run it — no administrator rights needed, it installs to your own user
-   profile.
-3. Launch it from the Start Menu.
+The releases named `ptb` and `stable` are not versions. Each always holds
+the newest build of its channel, and installed copies check it for
+updates.
 
-## What's inside
+## Version numbers
 
-- **Atlas** — real-time navigation: your live position and system, a
-  zoomable star map with terrain and water overlays, distance measuring,
-  and quick search across systems, bodies, and points of interest.
-- **Radio** — encrypted, frequency-based voice comms, scoped per star
-  system.
-- Sign-in is a one-time UCI (Aegis) device-code login that covers every
-  device you pair afterward.
+A version is the date the build was made, in UTC: year, month, day.
 
-## Two ways to run it
+| Version | Meaning |
+|---|---|
+| `2026.12.1-ptb` | The PTB made on 1 December 2026 |
+| `2026.12.1-ptb.2` | A second PTB made the same day |
+| `2026.12.1` | A stable made on 1 December 2026 |
 
-- **One machine.** Install HorizonOS on the same PC as Star Citizen — it
-  runs as both the agent and the interface together.
-- **Two machines.** Run the agent on the gaming PC and the interface
-  anywhere else on your LAN — a laptop, a tablet's browser, a second
-  monitor. They pair over a one-time 6-digit code, entered once per
-  device.
+Builds before 25 November 2026 were numbered `0.3.0-ptb.N`. Every dated
+build is newer than all of them.
 
-## Auto-updates
+## Help
 
-Both channels check for updates from this repo: PTB installs from the
-`ptb` release, stable installs from the `stable` release, each signed
-against a key kept out of the source tree entirely. PTB builds are
-numbered `X.Y.0-ptb.N`, where N is one build counter that never resets;
-a stable is the PTB that was promoted, `X.Y.0`, and `X.Y.1` onwards are
-hotfixes to it. If a build doesn't prompt you for a newer version yet,
-grabbing the latest installer above always works too.
+Support is on the [Apex Starcomm Discord](https://discord.gg/yHFEjcmnaB),
+not in this repository's issues.
 
-## System requirements
-
-- Windows 10/11, 64-bit
-- Microsoft Edge WebView2 Runtime (already present on most up-to-date
-  Windows installs — the installer will ask if it's missing)
-
-## Status
-
-HorizonOS is early and under active development, especially on the PTB
-channel — expect rough edges. [Open an issue](https://github.com/apexstarcomm/horizonos-releases/issues)
-if something breaks.
+- A question, or something that is not working: ask in **#help**.
+- A bug or an idea for a feature: post it in **#bugs-and-ideas**.
+- Anything private or about your account: open a ticket in
+  **#create-ticket**.
