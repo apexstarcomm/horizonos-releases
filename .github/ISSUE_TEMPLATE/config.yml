@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and problems
+    url: https://discord.gg/yHFEjcmnaB
+    about: "Something is not working, or you are not sure how to do it? Ask in the #help forum on our Discord."
+  - name: Bugs and feature requests
+    url: https://discord.gg/yHFEjcmnaB
+    about: "Found a bug or have an idea? Post it in the #bugs-and-ideas forum on our Discord."
+  - name: Private or account matters
+    url: https://discord.gg/yHFEjcmnaB
+    about: "Anything private or about your account goes in a ticket. Open one in #create-ticket on our Discord."
